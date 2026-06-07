@@ -1,0 +1,99 @@
+/* Reset browser defaults. The '*' selector targets every element on the page. Setting margin: 0 and padding: 0 removes the browser's default spacing so you have full control. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Center the page content.
+    The body styles use flexbox (display: flex) to center your content both horizontally and vertically on the page. The .container class limits how wide your content stretches, keeping it readable. */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3748;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Constrain the content width */
+.container {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+/* header h1 makes your name large (2.5rem) and dark.
+
+
+
+.hero .tagline styles the tagline in a lighter gray to create visual hierarchy.
+
+
+
+.about and .links sections get spacing between them with margin-bottom.
+
+
+
+.link-button creates pill-shaped buttons using border-radius: 9999px. The transition property makes the color change smooth when hovering. */
+
+/* Header name styling */
+header h1 {
+    font-size: 2.5rem;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+}
+
+/* Hero tagline styling */
+.hero .tagline {
+    font-size: 1.2rem;
+    color: #4a5568;
+    margin-bottom: 2rem;
+}
+
+/* About section spacing */
+.about {
+    margin-bottom: 2rem;
+}
+
+.about h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #1a202c;
+}
+
+.about p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4a5568;
+}
+
+/* Links section styling */
+.links {
+    margin-bottom: 2rem;
+}
+
+.links h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #1a202c;
+}
+
+/* Pill-shaped link buttons */
+.link-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    margin: 0.5rem;
+    background-color: #4299e1;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 9999px;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+}
+
+.link-button:hover {
+    background-color: #2b6cb0;
+}
