@@ -1,59 +1,73 @@
-/* Reset browser defaults. The '*' selector targets every element on the page. Setting margin: 0 and padding: 0 removes the browser's default spacing so you have full control. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Center the page content.
-    The body styles use flexbox (display: flex) to center your content both horizontally and vertically on the page. The .container class limits how wide your content stretches, keeping it readable. */
+:root {
+    --bg-color: #f0f4f8;
+    --text-color: #2d3748;
+    --heading-color: #1a202c;
+    --subtle-color: #4a5568;
+    --button-bg: #4299e1;
+    --button-hover: #2b6cb0;
+    --button-text: #ffffff;
+}
+
+body.dark {
+    --bg-color: #1a202c;
+    --text-color: #e2e8f0;
+    --heading-color: #f7fafc;
+    --subtle-color: #a0aec0;
+    --button-bg: #63b3ed;
+    --button-hover: #90cdf4;
+    --button-text: #1a202c;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: #f0f4f8;
-    color: #2d3748;
+    background-color: var(--bg-color);
+    color: var(--text-color);
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 2rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Constrain the content width */
 .container {
     max-width: 600px;
     width: 100%;
     text-align: center;
 }
 
-/* header h1 makes your name large (2.5rem) and dark.
+header {
+    position: relative;
+}
 
-
-
-.hero .tagline styles the tagline in a lighter gray to create visual hierarchy.
-
-
-
-.about and .links sections get spacing between them with margin-bottom.
-
-
-
-.link-button creates pill-shaped buttons using border-radius: 9999px. The transition property makes the color change smooth when hovering. */
-
-/* Header name styling */
 header h1 {
     font-size: 2.5rem;
-    color: #1a202c;
+    color: var(--heading-color);
     margin-bottom: 0.5rem;
 }
 
-/* Hero tagline styling */
+.theme-toggle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
 .hero .tagline {
     font-size: 1.2rem;
-    color: #4a5568;
+    color: var(--subtle-color);
     margin-bottom: 2rem;
 }
 
-/* About section spacing */
 .about {
     margin-bottom: 2rem;
 }
@@ -61,16 +75,15 @@ header h1 {
 .about h2 {
     font-size: 1.5rem;
     margin-bottom: 0.75rem;
-    color: #1a202c;
+    color: var(--heading-color);
 }
 
 .about p {
     font-size: 1rem;
     line-height: 1.7;
-    color: #4a5568;
+    color: var(--subtle-color);
 }
 
-/* Links section styling */
 .links {
     margin-bottom: 2rem;
 }
@@ -78,16 +91,15 @@ header h1 {
 .links h2 {
     font-size: 1.5rem;
     margin-bottom: 1rem;
-    color: #1a202c;
+    color: var(--heading-color);
 }
 
-/* Pill-shaped link buttons */
 .link-button {
     display: inline-block;
     padding: 0.75rem 1.5rem;
     margin: 0.5rem;
-    background-color: #4299e1;
-    color: #ffffff;
+    background-color: var(--button-bg);
+    color: var(--button-text);
     text-decoration: none;
     border-radius: 9999px;
     font-size: 1rem;
@@ -95,5 +107,5 @@ header h1 {
 }
 
 .link-button:hover {
-    background-color: #2b6cb0;
+    background-color: var(--button-hover);
 }
